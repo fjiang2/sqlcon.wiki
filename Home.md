@@ -1,10 +1,14 @@
-Welcome to the sqlcon wiki!
+##Welcome to the sqlcon wiki!
 
 sqlcon is a console application which connects multiple SQL Servers organized by tree. Managing sql server likes DOS command such as dir, cd, copy, type, ren, del, comp, type and etc. 
 
-##Main features:
-* compare table/database schema comparison.
-* compare table/database data comparison. 
-* export insert/create/update statements
-* copy table schema/data from one server to another.
-* search database/table/column names by wildcard supported
+####Main features:
+* Support all standard SQL clauses.
+* Compare table/database schema comparison.
+* Compare table/database data comparison. 
+* Synchronize 2 database from different SQL servers.
+* Export insert/create/update statements
+* Copy table schema/data from one server to another.
+* Search database/table/column names by wildcard supported
+* Search view, stored proc, indices.
+ 
