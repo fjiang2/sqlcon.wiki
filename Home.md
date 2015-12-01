@@ -9,6 +9,6 @@ sqlcon is a console application which connects multiple SQL Servers organized by
 * Synchronize 2 database from different SQL servers.
 * Export insert/create/update statements
 * Copy table schema/data from one server to another.
-* Search database/table/column names by wildcard supported
-* Search view, stored proc, indices.
- 
+* Search database/table/column/view/proc by pattern/wildcard
+* Export data rows in SQL clause, Json, or C# anonymous classes.
+* Execute SQL script file.
